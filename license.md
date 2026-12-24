@@ -7,7 +7,7 @@ This repository contains software, cad designs and other materials. The licensin
 All firmware, scripts, and other software components are licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 See `license-gnu-gpl-v3.md` for the full license text.
 
-Keep in mind, software in `/firmware` is derived from [Squeezelite](https://github.com/sle118/squeezelite-esp32).
+Keep in mind, software in `/firmware` is derived from [squeezelite-esp32](https://github.com/sle118/squeezelite-esp32).
 
 ## CAD and Other Materials
 
