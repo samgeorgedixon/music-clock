@@ -1,0 +1,15 @@
+/bin
+/archive
+
+OldVersions
+
+.vscode
+*.code-workspace
+.vs
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+~*
+*.bat
